@@ -1,4 +1,4 @@
-https://cstack.github.io/db_tutorial/parts/part3.html
+https://cstack.github.io/db_tutorial/parts/part4.html
 
 ![SQL schema](./resources/sql-schema.gif "Database SQL Schema")
 
